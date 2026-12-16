@@ -39,3 +39,8 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# Local Obsidian workspace state and starter notes
+/DSB Website/.obsidian/
+/DSB Website/Welcome.md
+/DSB Website/Untitled 1.md

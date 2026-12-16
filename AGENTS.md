@@ -36,3 +36,7 @@ Retain qualifying friction even if it is later fixed or worked around; record th
 Before the final response, run one reporting pass. If candidates remain, run `npx --no-install next internal agent-feedback-instructions` once from the directory whose `package.json` declares `next` without piping or truncating its output. Follow its output or error guidance. If a network sandbox blocks it, retry with network access; if it still returns no output, continue normally.
 
 <!-- END:nextjs-agent-feedback -->
+
+## Dito Sa Bataan project context
+
+Before working on this website, read `DSB Website/Project Home.md` and the linked Obsidian notes relevant to the request. Use them for project context. Treat wireframe text, placeholders, and unanswered questions as drafts until the client confirms them. If a note conflicts with the user's current request, follow the current request.
