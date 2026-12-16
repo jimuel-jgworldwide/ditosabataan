@@ -47,8 +47,8 @@ export default function HeroVideo() {
       muted
       loop
       playsInline
-      width={1440}
-      height={716}
+      width={960}
+      height={540}
       aria-hidden="true"
       tabIndex={-1}
     >

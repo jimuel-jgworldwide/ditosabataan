@@ -6,7 +6,7 @@ This is the current website structure. The content is a draft based on the wiref
 
 | Page | Route | Content needed |
 | --- | --- | --- |
-| Home | `/` | Supplied map video is in the hero; final introduction, featured places and stories still need approval. Interactive municipality map is in place. |
+| Home | `/` | Supplied scenic video is in the hero; final introduction, featured places and stories still need approval. Interactive municipality map is in place. |
 | Know Our Story | `/story` | Approved brand story, community imagery |
 | Explore Bataan | `/explore` | District introductions and town imagery |
 | Heritage & Sanctuary | `/churches` | Church photos, descriptions, verified visitor details |
