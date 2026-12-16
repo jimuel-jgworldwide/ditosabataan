@@ -9,7 +9,7 @@ Use this as the client review list. Add an answer below each item when it is con
 
 ## Brand and content
 
-- [ ] Can the client provide the original logo, fonts, colors, and brand guide?
+- [ ] Can the client provide a vector logo, fonts, and brand guide? A PNG logo was supplied for the website and is now in use.
 - [ ] Which wireframe copy is approved for publication?
 - [ ] Who will supply photos and confirm permission to use them?
 - [ ] Who will write and approve stories and destination descriptions?

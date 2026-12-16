@@ -12,6 +12,8 @@ This vault is the working notebook for the Dito Sa Bataan website. Start here wh
 
 - A responsive website scaffold has been built from the supplied wireframe screenshots.
 - Main navigation and representative detail pages are linked.
+- The supplied Dito Sa Bataan logo is used in the header, footer, and browser icon.
+- The supplied map interaction screen recording is used as the muted, looping homepage banner. Visitors can pause it; reduced-motion settings show its poster until they choose to play.
 - The homepage has an interactive raised Bataan map traced from the supplied wireframe image. It starts with no highlighted place; hovering a town card or map region highlights that municipality, and selecting a region opens its town page. Shared divider lines come from one overlay to avoid doubled edges. The contours are illustrative, not survey boundaries.
 - Photos, maps, article bodies, contact details, and social links still need approved source material.
 - The contact form is a visible placeholder; sending is disabled until a form service is chosen.
